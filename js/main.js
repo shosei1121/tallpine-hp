@@ -86,4 +86,18 @@ document.addEventListener('DOMContentLoaded', () => {
     card.style.transitionDelay = `${i * 0.1}s`;
   });
 
+  // --- Hero Slideshow ---
+  const slides = document.querySelectorAll('.hero-slide');
+  if (slides.length > 1) {
+    let currentSlide = 0;
+    setInterval(() => {
+      slides[currentSlide].classList.remove('active');
+      // Reset scale for smooth re-animation
+      slides[currentSlide].style.transform = 'scale(1.08)';
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].style.transform = '';
+      slides[currentSlide].classList.add('active');
+    }, 5000);
+  }
+
 });
