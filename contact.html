@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご予約・お問い合わせ｜トータルサロン Tall Pine｜山口県周南市</title>
+  <meta name="description" content="Tall Pineのご予約・お問い合わせページ。お電話・LINE・Instagram DM・Web予約フォームからお気軽にご連絡ください。完全予約制の山口県周南市プライベートサロン。">
+  <meta name="keywords" content="予約,お問い合わせ,周南市,サロン,エステ,Tall Pine">
+  <link rel="canonical" href="https://tallpine.jp/contact.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Tall Pine<span>トータルサロン</span></a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="facial.html">フェイシャル</a></li>
+          <li><a href="body.html">ボディケア</a></li>
+          <li><a href="headspa.html">ヘッドスパ</a></li>
+          <li><a href="price.html">料金一覧</a></li>
+          <li><a href="voice.html">お客様の声</a></li>
+          <li><a href="contact.html" class="nav-cta">ご予約</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="メニュー"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <p class="section-label">Reservation & Contact</p>
+    <h1 class="section-title">ご予約・お問い合わせ</h1>
+    <div class="gold-line-center"></div>
+    <p class="breadcrumb"><a href="index.html">ホーム</a> ＞ ご予約・お問い合わせ</p>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+
+      <!-- Contact Methods -->
+      <div class="text-center fade-in" style="margin-bottom: 50px;">
+        <p class="section-subtitle" style="margin: 0 auto;">
+          ご予約は完全予約制となっております。<br>
+          お電話・LINE・Instagram DM、または下記のWeb予約フォームからお気軽にお問い合わせください。
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Contact Methods -->
+        <div class="fade-in-left">
+          <h3 class="section-title" style="font-size: 1.3rem;">お問い合わせ方法</h3>
+          <div class="gold-line"></div>
+
+          <div class="contact-methods">
+            <div class="contact-method">
+              <span class="icon">📞</span>
+              <div>
+                <p class="label">お電話でのご予約</p>
+                <p class="value"><a href="tel:09074807646" style="color: var(--gold);">090-7480-7646</a></p>
+                <p class="label">※施術中は出られない場合がございます</p>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="icon">💬</span>
+              <div>
+                <p class="label">LINEでのご予約</p>
+                <p class="value">LINEでお気軽にメッセージください</p>
+                <p class="label">※24時間受付・返信は営業時間内</p>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="icon">📸</span>
+              <div>
+                <p class="label">Instagram DMでのご予約</p>
+                <p class="value">InstagramのDMからもご予約可能です</p>
+                <p class="label">※施術の様子やお知らせも発信中</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="background: var(--cream); padding: 24px; border-radius: 4px;">
+            <h4 style="font-size: 0.9rem; color: var(--text-dark); margin-bottom: 12px;">📍 サロン情報</h4>
+            <table class="salon-info-table">
+              <tr><th>所在地</th><td>山口県周南市（詳細住所準備中）</td></tr>
+              <tr><th>営業時間</th><td>10:00〜17:00</td></tr>
+              <tr><th>定休日</th><td>不定休</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- Right: Reservation Form -->
+        <div class="fade-in-right">
+          <h3 class="section-title" style="font-size: 1.3rem;">Web予約フォーム</h3>
+          <div class="gold-line"></div>
+          <p style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 24px;">
+            以下のフォームからご予約リクエストを送信いただけます。<br>
+            確認後、折り返しご連絡いたします。
+          </p>
+
+          <form id="reservationForm">
+            <div class="form-group">
+              <label>お名前 <span class="required">必須</span></label>
+              <input type="text" name="name" required placeholder="例：山田 花子">
+            </div>
+            <div class="form-group">
+              <label>フリガナ <span class="required">必須</span></label>
+              <input type="text" name="furigana" required placeholder="例：ヤマダ ハナコ">
+            </div>
+            <div class="form-group">
+              <label>電話番号 <span class="required">必須</span></label>
+              <input type="tel" name="phone" required placeholder="例：090-1234-5678">
+            </div>
+            <div class="form-group">
+              <label>メールアドレス</label>
+              <input type="email" name="email" placeholder="例：example@mail.com">
+            </div>
+            <div class="form-group">
+              <label>ご希望のメニュー <span class="required">必須</span></label>
+              <select name="menu" required>
+                <option value="">選択してください</option>
+                <option value="facial-trial">フェイシャル 初回無料体験（半顔）</option>
+                <option value="facial">フェイシャルメニュー</option>
+                <option value="body">ボディケアメニュー</option>
+                <option value="headspa">ヘッドスパメニュー</option>
+                <option value="set">セットメニュー</option>
+                <option value="consult">相談してから決めたい</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>ご希望の日時（第1希望）</label>
+              <input type="text" name="date1" placeholder="例：3月15日（土）14:00頃">
+            </div>
+            <div class="form-group">
+              <label>ご希望の日時（第2希望）</label>
+              <input type="text" name="date2" placeholder="例：3月16日（日）10:00頃">
+            </div>
+            <div class="form-group">
+              <label>ご質問・ご要望</label>
+              <textarea name="message" placeholder="お肌のお悩みやご要望、ご質問などご自由にお書きください"></textarea>
+            </div>
+            <button type="submit" class="form-submit">予約リクエストを送信</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-logo">Tall Pine</p>
+          <p class="footer-desc">山口県周南市のトータルビューティーサロン。<br>完全プライベート空間で、あなただけの<br>オーダーメイド美容をお届けします。</p>
+        </div>
+        <div>
+          <p class="footer-heading">Menu</p>
+          <div class="footer-links">
+            <a href="facial.html">フェイシャル</a>
+            <a href="body.html">ボディケア</a>
+            <a href="headspa.html">ヘッドスパ</a>
+            <a href="price.html">料金一覧</a>
+            <a href="voice.html">お客様の声</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">Contact</p>
+          <div class="footer-contact-item"><span class="icon">📞</span><a href="tel:09074807646">090-7480-7646</a></div>
+          <div class="footer-contact-item"><span class="icon">🕐</span><span>10:00〜17:00（不定休）</span></div>
+          <div class="footer-contact-item"><span class="icon">📍</span><span>山口県周南市</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 Total Salon Tall Pine. All Rights Reserved.</p></div>
+    </div>
+  </footer>
+  <div class="fixed-cta">
+    <a href="tel:09074807646" class="cta-tel">📞 電話する</a>
+    <a href="contact.html" class="cta-reserve">📅 予約する</a>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
